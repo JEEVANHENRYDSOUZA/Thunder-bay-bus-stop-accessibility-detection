@@ -108,9 +108,6 @@ The research investigates visual features such as:
 |---|---|
 | Shelter | Availability of weather protection |
 | Seating | Availability of passenger seating |
-| Shade | Environmental protection |
-| Payment facilities | Availability of payment infrastructure |
-| Accessibility objects | Identification of accessibility-related infrastructure |
 | Potential obstructions | Identification of possible physical barriers |
 
 The final detection classes are defined by the annotations and the class ordering in the dataset configuration file.
